@@ -18,7 +18,10 @@ public class PessoaModel {
     private Long id;
     private String nome;
     private int idade;
+    
+    @Column(unique = true)
     private String email;
+    
     @ManyToOne
     @JoinColumn(name = "missoes_id")
     private ProfissoesModel profissoes;
