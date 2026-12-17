@@ -25,6 +25,11 @@ public class PessoaController {
     public List<PessoaModel> getPessoa() {
         return pessoaService.getPessoas();
     }
+    
+    @GetMapping("/listar/{id}")
+    public PessoaModel getPessoaById(@PathVariable Long id){
+        return pessoaService.getPessoasById(id);
+    }
 
     @PutMapping("/atualizar")
     public String updatePessoa() {
