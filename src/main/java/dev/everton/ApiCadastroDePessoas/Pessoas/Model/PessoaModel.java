@@ -24,6 +24,6 @@ public class PessoaModel {
     private String email;
 
     @ManyToOne
-    @JoinColumn(name = "missoes_id")
+    @JoinColumn(name = "profissoes_id")
     private ProfissoesModel profissoes;
 }
