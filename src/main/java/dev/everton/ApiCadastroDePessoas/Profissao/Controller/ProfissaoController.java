@@ -1,16 +1,16 @@
-package dev.everton.ApiCadastroDePessoas.Profissoes.Controller;
+package dev.everton.ApiCadastroDePessoas.Profissao.Controller;
 
 import org.springframework.web.bind.annotation.*;
 
 @RestController
-@RequestMapping("profissao")
-public class ProfissoesController {
+@RequestMapping("profissoes")
+public class ProfissaoController {
     @PostMapping("/cadastar")
     public String createProfissao() {
         return "Cadastrar profissão";
     }
     
-    @GetMapping("/consultar")
+    @GetMapping("/listar")
     public String getProfissao() {
         return "Consultar profissão";
     }

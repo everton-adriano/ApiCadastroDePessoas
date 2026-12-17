@@ -1,6 +1,6 @@
 package dev.everton.ApiCadastroDePessoas.Pessoas.Model;
 
-import dev.everton.ApiCadastroDePessoas.Profissoes.Model.ProfissoesModel;
+import dev.everton.ApiCadastroDePessoas.Profissao.Model.ProfissaoModel;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Data;
@@ -25,5 +25,5 @@ public class PessoaModel {
 
     @ManyToOne
     @JoinColumn(name = "profissoes_id")
-    private ProfissoesModel profissoes;
+    private ProfissaoModel profissoes;
 }

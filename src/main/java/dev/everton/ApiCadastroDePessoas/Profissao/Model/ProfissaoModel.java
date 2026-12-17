@@ -1,5 +1,6 @@
-package dev.everton.ApiCadastroDePessoas.Profissoes.Model;
+package dev.everton.ApiCadastroDePessoas.Profissao.Model;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
 import dev.everton.ApiCadastroDePessoas.Pessoas.Model.PessoaModel;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
@@ -14,7 +15,7 @@ import java.util.List;
 @NoArgsConstructor
 @AllArgsConstructor
 
-public class ProfissoesModel {
+public class ProfissaoModel {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
@@ -23,6 +24,7 @@ public class ProfissoesModel {
     private String nivel;
 
     @OneToMany(mappedBy = "profissoes")
+    @JsonIgnore
     private List<PessoaModel> pessoa;
 }
 
