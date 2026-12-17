@@ -1,18 +1,29 @@
 package dev.everton.ApiCadastroDePessoas.Pessoas.Controller;
 
+import dev.everton.ApiCadastroDePessoas.Pessoas.Model.PessoaModel;
+import dev.everton.ApiCadastroDePessoas.Pessoas.Service.PessoaService;
 import org.springframework.web.bind.annotation.*;
 
+import java.util.List;
+
 @RestController
-@RequestMapping("pessoa")
+@RequestMapping("pessoas")
 public class PessoaController {
+    
+    final private PessoaService pessoaService;
+    
+    public PessoaController(PessoaService pessoaService){
+        this.pessoaService = pessoaService;
+    }
+    
     @PostMapping("/cadastrar")
     public String createPessoa() {
-        return "Cadatrar";
+        return "Cadastrar";
     }
 
-    @GetMapping("/consultar")
-    public String getPessoa() {
-        return "Consultar";
+    @GetMapping("/listar")
+    public List<PessoaModel> getPessoa() {
+        return pessoaService.getPessoas();
     }
 
     @PutMapping("/atualizar")
