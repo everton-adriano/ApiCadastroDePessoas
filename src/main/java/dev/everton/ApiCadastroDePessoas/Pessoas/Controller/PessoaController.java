@@ -1,15 +1,29 @@
 package dev.everton.ApiCadastroDePessoas.Pessoas.Controller;
 
-import org.springframework.web.bind.annotation.GetMapping;
-import org.springframework.web.bind.annotation.RequestMapping;
-import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.bind.annotation.*;
 
 @RestController
-@RequestMapping
+@RequestMapping("pessoa")
 public class PessoaController {
-    @GetMapping("/boasvindas")
-    public String BoasVindas() {
-        return "Primeira rota";
+    @PostMapping("/cadastrar")
+    public String createPessoa() {
+        return "Cadatrar";
     }
+
+    @GetMapping("/consultar")
+    public String getPessoa() {
+        return "Consultar";
+    }
+
+    @PutMapping("/atualizar")
+    public String updatePessoa() {
+        return "atualizar";
+    }
+    
+    @DeleteMapping("/deletar")
+    public String deletePessoa() {
+        return "Deletar";
+    }
+
 
 }
