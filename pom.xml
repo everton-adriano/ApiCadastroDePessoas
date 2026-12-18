@@ -9,9 +9,9 @@
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>dev.everton</groupId>
-    <artifactId>ApiCadastroDePessoas</artifactId>
+    <artifactId>CadastroDeFuncionarios</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>CadastroDePessoas</name>
+    <name>CadastroDeFuncionarios</name>
     <description>Uma API de teste para cadastro de pessoas</description>
     <url/>
     <licenses>

@@ -1,18 +1,18 @@
-package dev.everton.ApiCadastroDePessoas.Pessoas.Model;
+package dev.everton.CadastroDeFuncionarios.Funcionario.Model;
 
-import dev.everton.ApiCadastroDePessoas.Profissao.Model.ProfissaoModel;
+import dev.everton.CadastroDeFuncionarios.Profissao.Model.ProfissaoModel;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 
 @Entity
-@Table(name = "tb_pessoas")
+@Table(name = "tb_funcionarios")
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
 
-public class PessoaModel {
+public class FuncionarioModel {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;

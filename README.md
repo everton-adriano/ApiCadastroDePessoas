@@ -1,1 +1,1 @@
-Api para cadastro de pessoas para validar meus conhecimentos de Java e Spring Boot.
+Api de cadastro de funcionários para validar meus conhecimentos de Java e Spring Boot.

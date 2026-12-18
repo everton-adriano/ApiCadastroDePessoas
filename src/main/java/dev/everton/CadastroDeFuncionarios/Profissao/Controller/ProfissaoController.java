@@ -1,4 +1,4 @@
-package dev.everton.ApiCadastroDePessoas.Profissao.Controller;
+package dev.everton.CadastroDeFuncionarios.Profissao.Controller;
 
 import org.springframework.web.bind.annotation.*;
 
@@ -11,7 +11,12 @@ public class ProfissaoController {
     }
     
     @GetMapping("/listar")
-    public String getProfissao() {
+    public String findProfissao() {
+        return "Consultar profissão";
+    }
+
+    @GetMapping("/listar/{id}")
+    public String findProfissaoById(@PathVariable Long id) {
         return "Consultar profissão";
     }
 

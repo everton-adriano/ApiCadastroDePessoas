@@ -1,13 +1,13 @@
-package dev.everton.ApiCadastroDePessoas;
+package dev.everton.CadastroDeFuncionarios;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class ApiCadastroDePessoasApplication {
+public class CadastroDeFuncionariosApplication {
 
     public static void main(String[] args) {
-        SpringApplication.run(ApiCadastroDePessoasApplication.class, args);
+        SpringApplication.run(CadastroDeFuncionariosApplication.class, args);
     }
 
 }

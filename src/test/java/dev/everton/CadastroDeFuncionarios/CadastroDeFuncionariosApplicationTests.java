@@ -1,10 +1,10 @@
-package dev.everton.ApiCadastroDePessoas;
+package dev.everton.CadastroDeFuncionarios;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class ApiCadastroDePessoasApplicationTests {
+class CadastroDeFuncionariosApplicationTests {
 
 	@Test
 	void contextLoads() {

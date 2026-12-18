@@ -1,7 +1,7 @@
-package dev.everton.ApiCadastroDePessoas.Profissao.Model;
+package dev.everton.CadastroDeFuncionarios.Profissao.Model;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
-import dev.everton.ApiCadastroDePessoas.Pessoas.Model.PessoaModel;
+import dev.everton.CadastroDeFuncionarios.Funcionario.Model.FuncionarioModel;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Data;
@@ -25,6 +25,6 @@ public class ProfissaoModel {
 
     @OneToMany(mappedBy = "profissoes")
     @JsonIgnore
-    private List<PessoaModel> pessoa;
+    private List<FuncionarioModel> pessoa;
 }
 
